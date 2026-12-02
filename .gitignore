@@ -1,0 +1,17 @@
+# Large dataset files (GitHub rejects files > 100 MB; Data/ contains ~2.6 GB of CSVs)
+Data/
+*.csv
+*.zip
+*.tar.gz
+
+# Checkpoints, backups, and temporary files
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.bak
+*~
+Old_*.ipynb
+
+# Virtual environments
+venv/
+.env/
