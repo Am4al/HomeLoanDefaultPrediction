@@ -121,7 +121,6 @@ Using validation **Platt Scaling Calibration** (Brier Score = **`0.0676`**, cali
 
 ```
 ├── HomeLoanDefaultPrediction.ipynb   # Complete executed notebook (EDA, modeling, calibration, & reports)
-├── PRCP-1006-HomeLoanDef.docx        # Official problem statement & data description
 ├── README.md                         # Comprehensive project documentation
 └── .gitignore                        # Excludes large CSV datasets (>100 MB), checkpoints, & backups
 ```
